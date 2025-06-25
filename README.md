@@ -1,7 +1,7 @@
 # Semantikos releases #
 
 
-## Semantikos 2024-1
+## Semantikos 2024-2
 
 ### data
 
