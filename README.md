@@ -6,7 +6,7 @@
 ### data
 
 * WordNet 3.1
-* [OEWN 2024 release](https://github.com/globalwordnet/english-wordnet/releases/tag/2024-edition)
+* [OEWN 2026 release](https://github.com/globalwordnet/english-wordnet/releases/tag/2026-edition)
 * \+ formatted examples
 * \+ usages factored out
 * SyntagNet 1.0
